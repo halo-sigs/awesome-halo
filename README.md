@@ -86,6 +86,7 @@
 - [halo-theme-gui](https://github.com/CirillaQL/halo-theme-gui) - 传统水墨风格的 Halo 博客主题，以宣纸底色、书法题字与朱红点缀营造疏朗安静的主题。
 - [halo-theme-halorum](https://github.com/xzyone/halo-theme-halorum) - Halorum 是一款面向 Halo 的轻论坛风格主题，基于 [mulingyuer/Typecho_Theme_JJ](https://github.com/mulingyuer/Typecho_Theme_JJ) 的视觉语言移植并重构。
 - [halo-theme-vahlok](https://github.com/Aziteee/halo-theme-vahlok) - 一款暗金色调、古典风格的博客主题
+- [sky blog4](https://github.com/sky121666/theme-sky-blog-4) - 以照片日记为主的 Halo 主题，支持图文瀑布流、方格影集和长文归档。
 
 
 ### 插件
